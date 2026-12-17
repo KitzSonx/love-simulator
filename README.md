@@ -8,6 +8,10 @@ Browse a template, personalize its content, and preview the result. The reposito
 
 See [project documentation](./docs) and the [original project brief](./Multi-Template%20Love%20Simulator%20SaaS.md).
 
+## Usage example
+
+[Open the deployed app](https://love-simulator-teal.vercel.app/). Pick a template, add a message and an image, and use the preview to see how the surprise page looks before proceeding to checkout.
+
 ## Run locally
 
 ```bash
